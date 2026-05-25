@@ -27,9 +27,9 @@ pose_landmarker_full.task
 relabel.py
 - Streamlit app for labeling / relabeling dataset.
 
-- ## Training Module
+## Training Module
 
-The training directory contains Jupyter notebooks for experimenting with different model architectures. The metadata file also provided the added option of inputting additional song features in addition to the landmarks / images to assist in detection.
+The training directory contains Jupyter notebooks for experimenting with different model architectures. The metadata file also provides the added option of inputting additional features (song speed, character, etc.) in addition to the landmarks / images to assist in detection.
 
 CovNet
 - covnet.ipynb
