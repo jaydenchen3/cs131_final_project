@@ -60,6 +60,10 @@ Example:
 every_sec = 10
 -> extracts one frame every 10 seconds
 
+Author:
+-------
+Jayden Chen
+
 Credits:
 --------
 Frame extraction logic adapted from community
@@ -173,7 +177,7 @@ def extract_frames_by_time(
 # Batch process all videos in folder
 # ========================================================
 
-folder_path = r"C:\Users\carro\Documents\2025-2026\Spring Quarter\CS131\Final Project\video_dataset_3"
+folder_path = r"C:\Users\carro\Documents\2025-2026\Spring Quarter\CS131\Final Project\video_dataset_"
 
 for filename in os.listdir(folder_path):
 
@@ -183,12 +187,12 @@ for filename in os.listdir(folder_path):
 
         print("Processing:", file_path)
 
-        output_dir = "output_time_dataset_3"
+        output_dir = "output_time_dataset_3_every_sec"
 
         extract_frames_by_time(
             video_path=file_path,
             frames_dir=output_dir,
             overwrite=False,
-            start_sec=5,   # start extracting at 5 seconds
+            start_sec=2.5,   # start extracting at 5 seconds
             every_sec=5   # extract one frame every 10 seconds
         )

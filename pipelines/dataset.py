@@ -39,6 +39,10 @@ Expected Excel Columns:
 - include     : 1 if included in dataset
 - label       : binary class label (0 or 1)
 
+Author:
+-------
+Jayden Chen
+
 Date:
 -----
 2026-05-10
@@ -52,9 +56,9 @@ from pathlib import Path
 # CONFIG
 # ---------------------------------------------------
 
-EXCEL_FILE = r"C:\Users\carro\Documents\2025-2026\Spring Quarter\CS131\Final Project\image_annotation_sheet_video_dataset_3.xlsx"
+EXCEL_FILE = r"C:\Users\carro\Documents\2025-2026\Spring Quarter\CS131\Final Project\exported_dataset\image_annotation_sheet_video_dataset_1_new.xlsx"
 
-OUTPUT_DIR = Path(r"C:\Users\carro\Documents\2025-2026\Spring Quarter\CS131\Final Project\tf_dataset_new_3")
+OUTPUT_DIR = Path(r"C:\Users\carro\Documents\2025-2026\Spring Quarter\CS131\Final Project\tf_dataset_new_1_every_sec")
 
 # ---------------------------------------------------
 # LOAD EXCEL

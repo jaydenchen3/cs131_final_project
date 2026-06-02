@@ -49,6 +49,10 @@ start      : starting frame index
 end        : ending frame index
 every      : save every Nth frame
 
+Author:
+-------
+Jayden Chen
+
 Credits:
 --------
 Frame extraction logic adapted from community OpenCV

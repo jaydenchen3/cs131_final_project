@@ -1,3 +1,37 @@
+"""
+image_annotation_tool.py
+
+Interactive Streamlit application for reviewing, labeling, and exporting
+image datasets.
+
+Features:
+- Displays images from a dataset one sample at a time.
+- Assign binary labels (0 or 1) to each image.
+- Mark images for inclusion or exclusion in the final dataset.
+- Track review progress across all samples.
+- Persist annotations to an Excel spreadsheet.
+- Export annotated images into separate folders based on inclusion status.
+- Generate an exported spreadsheet containing all annotation metadata.
+
+Inputs:
+    ROOT_FOLDER  - Directory containing images to review.
+    EXCEL_FILE   - Spreadsheet containing image paths and annotations.
+
+Outputs:
+    SAVE_FILE    - Updated annotation spreadsheet.
+    EXPORT_FOLDER/
+        ├── include_1/
+        ├── include_0/
+        ├── unlabeled/
+        └── dataset_labels.xlsx
+
+Usage:
+    streamlit run image_annotation_tool.py
+
+Author: Jayden Chen
+Date: 06/02/2026
+"""
+
 import streamlit as st
 import pandas as pd
 from pathlib import Path
@@ -87,20 +121,20 @@ div.stButton > button {
 # =========================
 ROOT_FOLDER = (
     r"C:\Users\carro\Documents\2025-2026"
-    r"\Spring Quarter\CS131\Final Project\output_time_dataset_3"
+    r"\Spring Quarter\CS131\Final Project\output_time_dataset_1_every_sec"
 )
 
-EXCEL_FILE = r"C:\Users\carro\Documents\2025-2026\Spring Quarter\CS131\Final Project\image_annotation_sheet_video_dataset_3.xlsx"
+EXCEL_FILE = r"C:\Users\carro\Documents\2025-2026\Spring Quarter\CS131\Final Project\image_annotation_sheet_video_dataset_1_new.xlsx"
 
 SAVE_FILE = (
     r"C:\Users\carro\Documents\2025-2026"
     r"\Spring Quarter\CS131\Final Project"
-    r"\exported_dataset\image_annotation_sheet_video_dataset_relabeled_3.xlsx"
+    r"\exported_dataset\image_annotation_sheet_video_dataset_1_new.xlsx"
 )
 
 EXPORT_FOLDER = (
     r"C:\Users\carro\Documents\2025-2026"
-    r"\Spring Quarter\CS131\Final Project\exported_dataset_3"
+    r"\Spring Quarter\CS131\Final Project\exported_dataset_new"
 )
 
 # =========================
